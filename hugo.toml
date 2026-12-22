@@ -1,5 +1,5 @@
 baseURL = "https://fishysnotebook.com/"
-languageCode = "en-us"
+locale = "en-US"
 title = "Fishy's Notebook"
 theme = "PaperMod"
 enableRobotsTXT = true
