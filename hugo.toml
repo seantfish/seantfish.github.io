@@ -13,6 +13,7 @@ enableRobotsTXT = true
   ShowPostNavLinks = true
   ShowBreadCrumbs = true
   ShowCodeCopyButtons = true
+  disableSpecial1stPost = true
   mainSections = ["projects"]
 
   [[params.socialIcons]]
