@@ -1,9 +1,8 @@
 ---
-layout: post
 title: "Notes: Explanation Types and Strategies"
 date: 2022-03-16
 categories: [notes]
-permalink: /posts/notes/ai/xai_exptypes/
+url: /posts/notes/ai/xai_exptypes/
 ---
 
 ## Explanation Types

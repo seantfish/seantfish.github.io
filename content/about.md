@@ -1,7 +1,8 @@
 ---
-layout: page
-title: About
-permalink: /about/
+title: "About"
+url: "/about/"
+showDate: false
+showReadingTime: false
 ---
 
 ## Hello there!

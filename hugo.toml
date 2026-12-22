@@ -1,0 +1,50 @@
+baseURL = "https://fishysnotebook.com/"
+languageCode = "en-us"
+title = "Fishy's Notebook"
+theme = "PaperMod"
+enableRobotsTXT = true
+
+[pagination]
+  pagerSize = 10
+
+[params]
+  defaultTheme = "auto"
+  ShowReadingTime = true
+  ShowPostNavLinks = true
+  ShowBreadCrumbs = true
+  ShowCodeCopyButtons = true
+  mainSections = ["posts"]
+
+  [params.homeInfoParams]
+    Title = "Hello there!"
+    Content = "Welcome to my online notebook — a collection of notes, project updates, and other posts. My name is Sean Fish, a student at Georgia Tech studying computer science. For more information about me, read my *About* page."
+
+  [[params.socialIcons]]
+    name = "github"
+    url = "https://github.com/seantfish"
+
+  [[params.socialIcons]]
+    name = "twitter"
+    url = "https://twitter.com/seantfish"
+
+  [[params.socialIcons]]
+    name = "linkedin"
+    url = "https://linkedin.com/in/fish"
+
+[[menu.main]]
+  identifier = "about"
+  name = "About"
+  url = "/about/"
+  weight = 10
+
+[[menu.main]]
+  identifier = "categories"
+  name = "Categories"
+  url = "/categories/"
+  weight = 20
+
+[[menu.main]]
+  identifier = "posts"
+  name = "Posts"
+  url = "/posts/"
+  weight = 30

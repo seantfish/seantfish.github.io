@@ -1,9 +1,8 @@
 ---
-layout: post
 title: "Notes: Symbolic Chat Systems"
 date: 2021-01-29
 categories: [notes]
-permalink: /posts/notes/ai/symbolicchatbots/
+url: /posts/notes/ai/symbolicchatbots/
 ---
 
 # Symbolic methods

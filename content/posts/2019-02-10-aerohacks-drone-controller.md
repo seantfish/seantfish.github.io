@@ -1,9 +1,8 @@
 ---
-layout: post
 title: "Drone Controller - 2019 Aerohacks"
 date: 2019-02-10
 categories: [projects]
-permalink: /posts/projects/201902_aerohacks/
+url: /posts/projects/201902_aerohacks/
 ---
 
 NOTE: This write-up is from 2022.
