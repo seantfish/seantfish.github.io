@@ -13,11 +13,7 @@ enableRobotsTXT = true
   ShowPostNavLinks = true
   ShowBreadCrumbs = true
   ShowCodeCopyButtons = true
-  mainSections = ["posts"]
-
-  [params.homeInfoParams]
-    Title = "Hello there!"
-    Content = "Welcome to my online notebook — a collection of notes, project updates, and other posts. My name is Sean Fish, a student at Georgia Tech studying computer science. For more information about me, read my *About* page."
+  mainSections = ["_none"]
 
   [[params.socialIcons]]
     name = "github"
@@ -38,13 +34,7 @@ enableRobotsTXT = true
   weight = 10
 
 [[menu.main]]
-  identifier = "categories"
-  name = "Categories"
-  url = "/categories/"
-  weight = 20
-
-[[menu.main]]
   identifier = "posts"
   name = "Posts"
   url = "/posts/"
-  weight = 30
+  weight = 20
