@@ -26,6 +26,8 @@ enableRobotsTXT = true
   [params.homeInfoParams]
     Title = "Hello there!"
     Content = """
+![Fishy](/fishy-icon.svg)
+
 I'm **Sean Fish**, a PhD student in Robotics at Georgia Tech.
 
 See some of my projects below.

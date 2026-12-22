@@ -1,3 +1,10 @@
-body.dark .logo img {
+body.dark .logo img,
+body.dark .home-info .entry-content img[src="/fishy-icon.svg"] {
   filter: invert(1);
+}
+
+.home-info .entry-content img[src="/fishy-icon.svg"] {
+  width: 88px;
+  height: 88px;
+  margin-bottom: 0.75rem;
 }
