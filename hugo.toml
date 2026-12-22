@@ -13,7 +13,7 @@ enableRobotsTXT = true
   ShowPostNavLinks = true
   ShowBreadCrumbs = true
   ShowCodeCopyButtons = true
-  mainSections = ["_none"]
+  mainSections = ["projects"]
 
   [[params.socialIcons]]
     name = "github"
