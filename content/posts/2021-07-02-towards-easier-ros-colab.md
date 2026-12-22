@@ -2,7 +2,7 @@
 title: "Towards Easier ROS Setup & Collaboration – VSCode, Docker, and WSL2"
 date: 2021-07-02
 categories: [projects]
-url: /posts/projects/202107_towardseasiercolab/
+url: /posts/202107_towardseasiercolab/
 ---
 
 > *Note: This post was originally published on the Georgia Tech Marine Robotics Group website ([original page](https://marinerobotics.gtorg.gatech.edu/towards-easier-setup-collaboration-vscode-docker-and-wsl2/)) and has been archived here.*

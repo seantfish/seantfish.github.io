@@ -2,7 +2,7 @@
 title: "Notes: Symbolic Chat Systems"
 date: 2021-01-29
 categories: [notes]
-url: /posts/notes/ai/symbolicchatbots/
+url: /posts/symbolicchatbots/
 ---
 
 # Symbolic methods

@@ -2,7 +2,7 @@
 title: "Spring 2022 Projects"
 date: 2022-03-10
 categories: [projects]
-url: /posts/projects/202203_newmrgprojects/
+url: /posts/202203_newmrgprojects/
 ---
 
 ## Marine Robotics Group

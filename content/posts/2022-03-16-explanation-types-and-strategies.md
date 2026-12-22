@@ -1,11 +1,11 @@
 ---
-title: "Notes: Explanation Types and Strategies"
+title: "Some notes on explanation types and strategies"
 date: 2022-03-16
 categories: [notes]
-url: /posts/notes/ai/xai_exptypes/
+url: /posts/ai/xai_exptypes/
 ---
 
-## Explanation Types
+# Some notes on explanation types and strategies
 
 According to Tania Lombrozo in [Explanation and Abductive Inference](https://cognition.princeton.edu/sites/default/files/cognition/files/explanation_abductive_inference.pdf), there are three main types of explanation: mechanistic, functional / teleological, and formal.
 

@@ -2,7 +2,7 @@
 title: "Running ROS with GUI in Docker using Windows Subsystem for Linux 2 (WSL2)"
 date: 2020-08-15
 categories: [projects]
-url: /posts/projects/202008_rosguidockerwsl/
+url: /posts/202008_rosguidockerwsl/
 ---
 
 > *Note: This post was originally published on the Georgia Tech Marine Robotics Group website ([original page](https://marinerobotics.gtorg.gatech.edu/running-ros-with-gui-in-docker-using-windows-subsystem-for-linux-2-wsl2/)) and has been archived here.*

@@ -2,7 +2,7 @@
 title: "Binaries on Silverblue"
 date: 2020-12-06
 categories: [projects]
-url: /posts/projects/202012_silverblue/
+url: /posts/202012_silverblue/
 ---
 
 Recently I started playing around with Fedora Silverblue 33.

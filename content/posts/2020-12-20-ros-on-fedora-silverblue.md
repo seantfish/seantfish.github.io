@@ -2,7 +2,7 @@
 title: "ROS on Fedora Silverblue"
 date: 2020-12-20
 categories: [projects]
-url: /posts/projects/202012_rospod/
+url: /posts/202012_rospod/
 ---
 
 I’ve run Gazebo on WSL2 before, albeit sluggishly.
