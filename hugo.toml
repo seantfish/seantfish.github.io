@@ -18,11 +18,6 @@ enableRobotsTXT = true
   [params.assets]
     favicon = "/fishy.svg"
 
-  [params.label]
-    text = "Fishy's Notebook"
-    icon = "/fishy-icon.svg"
-    iconHeight = 28
-
   [params.homeInfoParams]
     Title = "Hello there!"
     Content = """

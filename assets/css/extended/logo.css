@@ -1,10 +1,21 @@
-body.dark .logo img,
-body.dark .home-info .entry-content img[src="/fishy-icon.svg"] {
+.home-info .entry-content img[src="/fishy-icon.svg"] {
+  display: block;
+  float: left;
+  width: 96px;
+  height: 96px;
+  padding: 14px;
+  margin: 0 1.25rem 0.5rem 0;
+  border-radius: 50%;
+  object-fit: contain;
+  background-color: #ffffff;
   filter: invert(1);
 }
 
-.home-info .entry-content img[src="/fishy-icon.svg"] {
-  width: 88px;
-  height: 88px;
-  margin-bottom: 0.75rem;
+body.dark .home-info .entry-content img[src="/fishy-icon.svg"] {
+  background-color: #f5f5f5;
+  filter: none;
+}
+
+.home-info .entry-footer {
+  clear: both;
 }
