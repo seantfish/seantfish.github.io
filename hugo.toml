@@ -18,18 +18,14 @@ enableRobotsTXT = true
   [params.homeInfoParams]
     Title = "Hello there!"
     Content = """
-I'm **Sean Fish**, a student working towards a BS/MS in Computer Science at Georgia Tech.
+I'm **Sean Fish**, a PhD student in Robotics at Georgia Tech.
 
-Some of my interests include maritime robotics, explainable AI, and filmmaking.
+See some of my projects below.
 """
 
   [[params.socialIcons]]
     name = "github"
     url = "https://github.com/seantfish"
-
-  [[params.socialIcons]]
-    name = "twitter"
-    url = "https://twitter.com/seantfish"
 
   [[params.socialIcons]]
     name = "linkedin"
