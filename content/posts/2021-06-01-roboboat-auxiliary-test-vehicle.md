@@ -3,6 +3,7 @@ title: "2021 RoboBoat Auxiliary Test Vehicle"
 date: 2021-06-01
 categories: [projects]
 url: /posts/202106_auxiliaryasv/
+draft: true
 ---
 
 For the RoboBoat 2021 competition, our team was essentially completely virtual. However, we tried our best to make the most of it. During this project, I experimented with two things:

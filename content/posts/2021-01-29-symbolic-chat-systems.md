@@ -1,5 +1,5 @@
 ---
-title: "Notes: Symbolic Chat Systems"
+title: "Some notes on symbolic chat systems"
 date: 2021-01-29
 categories: [notes]
 url: /posts/symbolicchatbots/
