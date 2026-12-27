@@ -1,3 +1,7 @@
+:root:not([data-theme="dark"]) {
+  --theme: rgb(245, 245, 245);
+}
+
 .home-info {
   min-height: auto;
   padding: 1.5rem 0;
