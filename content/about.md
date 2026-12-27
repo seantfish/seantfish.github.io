@@ -19,3 +19,4 @@ I'm **Sean Fish**, a PhD student in Robotics at Georgia Tech. My main research i
 - `2022-07` [ROS and Ubuntu on Windows (WSL2)](https://www.youtube.com/watch?v=Zo9Ms2_U_4c), Marine Robotics Group at Georgia Tech
 - `2022-04` [Intro to Microcontrollers](https://www.youtube.com/watch?v=XfWsvVRDOHo), Marine Robotics Group at Georgia Tech
 - `2021-03` [Intro to Marine Robotics](https://www.youtube.com/watch?v=mB9pgqpgeQQ), Marine Robotics Group at Georgia Tech
+

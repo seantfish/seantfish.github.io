@@ -1,5 +1,6 @@
 :root:not([data-theme="dark"]) body:not(.list) {
   background: rgb(245, 245, 245);
+  --code-bg: rgb(255, 255, 255);
 }
 
 .home-info {
