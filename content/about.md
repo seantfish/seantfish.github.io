@@ -6,6 +6,12 @@ showDate: false
 showReadingTime: false
 ---
 
+I'm **Sean Fish**, a PhD student in Robotics at Georgia Tech. My main research interest is in the validation of complex autonomous systems.
+
+## Talks
+
+- `2026-11` — I presented a Tech Talk at the 2026 Maritime RobotX Challenge on "Quick Onboarding and Integration Testing for ROS 2 Systems"
+
 ## Videos
 
 - `2023-02` — [Intro to micro-ROS](https://www.youtube.com/watch?v=aD3Lf-9cb0A), Marine Robotics Group at Georgia Tech

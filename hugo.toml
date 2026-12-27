@@ -37,13 +37,15 @@ See some of my projects below.
     url = "https://linkedin.com/in/fish"
 
 [[menu.main]]
-  identifier = "posts"
-  name = "Posts"
-  url = "/posts/"
-  weight = 10
-
-[[menu.main]]
   identifier = "about"
   name = "About"
   url = "/about/"
+  weight = 10
+
+[[menu.main]]
+  identifier = "posts"
+  name = "Posts"
+  url = "/posts/"
   weight = 20
+
+
