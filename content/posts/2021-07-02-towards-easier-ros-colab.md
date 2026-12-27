@@ -5,7 +5,7 @@ categories: [projects]
 url: /posts/202107_towardseasiercolab/
 ---
 
-> *Note: This post was originally published on the Georgia Tech Marine Robotics Group website ([original page](https://marinerobotics.gtorg.gatech.edu/towards-easier-setup-collaboration-vscode-docker-and-wsl2/)) and has been archived here.*
+> *Note: This post was originally published on the Georgia Tech Marine Robotics Group website (`https://marinerobotics.gtorg.gatech.edu/towards-easier-setup-collaboration-vscode-docker-and-wsl2/`, now offline) and has been archived here.*
 
 Visual Studio Code is a very powerful tool.
 

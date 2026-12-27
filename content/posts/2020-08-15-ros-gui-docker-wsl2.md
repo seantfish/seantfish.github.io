@@ -5,7 +5,7 @@ categories: [projects]
 url: /posts/202008_rosguidockerwsl/
 ---
 
-> *Note: This post was originally published on the Georgia Tech Marine Robotics Group website ([original page](https://marinerobotics.gtorg.gatech.edu/running-ros-with-gui-in-docker-using-windows-subsystem-for-linux-2-wsl2/)) and has been archived here.*
+> *Note: This post was originally published on the Georgia Tech Marine Robotics Group website (`https://marinerobotics.gtorg.gatech.edu/running-ros-with-gui-in-docker-using-windows-subsystem-for-linux-2-wsl2/`, now offline) and has been archived here.*
 
 With Virtual RobotX utilizing Docker, it seems like a good time to investigate how Docker can be utilized in improving onboarding. Windows is a very popular OS, and Linux dual booting can be a barrier to entry. Over several days, I researched how to get ROS and Gazebo functional on Docker on a Windows machine thanks to the magic of WSL2. 
 
